@@ -2,449 +2,420 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>云岭沙发 · 产品详情 HTML 试页 | 梵几 FNJI</title>
-  <meta name="description" content="梵几云岭沙发：山脊线模块化系统真皮沙发。意大利 DANI 头层牛皮，俄罗斯落叶松框架，8 种模块自由组合，适配多种户型。" />
-  <meta name="keywords" content="云岭沙发,梵几,FNJI,模块化沙发,真皮沙发,山脊线,DANI" />
-  <meta property="og:title" content="云岭沙发 · 梵几 FNJI" />
-  <meta property="og:description" content="灵活多变的模块化系统真皮沙发，提供多元生活解决方案。" />
-  <meta property="og:image" content="images/hero.jpg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>云岭沙发 · 产品详情 | 梵几 FNJI</title>
+  <meta name="description" content="梵几云岭沙发：山脊线模块化系统真皮沙发。意大利 DANI 头层牛皮，俄罗斯落叶松框架，8 种模块自由组合。" />
+  <meta name="keywords" content="云岭沙发,梵几,FNJI,模块化沙发,真皮沙发,山脊线" />
   <link rel="canonical" href="https://fnji.com/furniture-detail?id=2310&isTmType=0" />
   <style>
     :root {
-      --bg: #dbd3cc;
-      --bg2: #d5cdc5;
-      --text: #2b2b2b;
-      --muted: #6b6560;
-      --line: #a89f96;
+      --bg: #c4c4c4;
+      --bg-dark: #2b2b2b;
+      --text: #2f2f2f;
+      --muted: #6a6a6a;
       --max: 750px;
-      --pad: clamp(28px, 7vw, 52px);
-      --gap: clamp(40px, 9vw, 72px);
+      --pad: clamp(32px, 8vw, 56px);
+      --gap: clamp(44px, 10vw, 80px);
     }
     * { box-sizing: border-box; }
     html, body {
       margin: 0; padding: 0;
-      background: #ece7e2;
+      background: #e8e8e8;
       color: var(--text);
       font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
       -webkit-font-smoothing: antialiased;
-      line-height: 1.75;
+      line-height: 1.8;
     }
     .page {
       width: min(100%, var(--max));
       margin: 0 auto;
       background: var(--bg);
+      overflow: hidden;
     }
     img { display: block; width: 100%; height: auto; }
     figure { margin: 0; }
-    .sr-only {
-      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-      overflow: hidden; clip: rect(0,0,0,0); border: 0;
-    }
+    .inset { width: 86%; margin-left: auto; margin-right: auto; }
+    .inset-sm { width: 78%; margin-left: auto; margin-right: auto; }
 
+    /* —— Hero (text + mountain icon image) —— */
     .hero {
-      padding: clamp(56px, 12vw, 96px) var(--pad) clamp(28px, 6vw, 40px);
+      background: var(--bg-dark);
+      color: #bdbdbd;
       text-align: center;
-      background: var(--bg2);
-    }
-    .hero .line {
-      margin: 0 0 10px;
-      font-size: 11px;
-      letter-spacing: 0.42em;
-      color: var(--muted);
+      padding: clamp(72px, 16vw, 120px) var(--pad) clamp(56px, 12vw, 96px);
     }
     .hero h1 {
       margin: 0;
+      font-family: "Songti SC", "Noto Serif SC", "STSong", serif;
       font-size: clamp(28px, 7vw, 40px);
       font-weight: 500;
-      letter-spacing: 0.28em;
-      text-indent: 0.28em;
+      letter-spacing: 0.45em;
+      text-indent: 0.45em;
+      color: #cfcfcf;
     }
-    .hero .sub {
-      margin: 18px 0 0;
+    .hero .icon {
+      width: min(42%, 220px);
+      margin: 36px auto 28px;
+    }
+    .hero .series {
+      margin: 0;
+      font-size: clamp(14px, 3.2vw, 17px);
+      letter-spacing: 0.55em;
+      text-indent: 0.55em;
+    }
+    .hero .series-en {
+      margin: 8px 0 0;
+      font-size: 10px;
+      letter-spacing: 0.35em;
+      color: #8f8f8f;
+    }
+    .hero .tag {
+      margin: 36px 0 0;
+      font-family: "Songti SC", "Noto Serif SC", "STSong", serif;
       font-size: clamp(13px, 2.8vw, 15px);
       letter-spacing: 0.08em;
-      color: #3a3a3a;
-    }
-    .hero .en {
-      margin: 8px 0 0;
-      font-size: 11px;
-      letter-spacing: 0.22em;
-      color: var(--muted);
+      line-height: 1.9;
+      color: #b5b5b5;
     }
 
-    .intro {
-      padding: var(--gap) var(--pad);
+    /* —— Design inspiration —— */
+    .inspire {
+      padding: var(--gap) var(--pad) clamp(28px, 5vw, 40px);
       text-align: center;
     }
-    .intro .label {
-      margin: 0 0 8px;
-      font-size: 11px;
+    .inspire .badge {
+      width: 92px; height: 92px;
+      margin: 0 auto 28px;
+      border: 1px solid #8a8a8a;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px;
       letter-spacing: 0.35em;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      color: #444;
+    }
+    .inspire .en {
+      margin: 0 0 6px;
+      font-size: 11px;
+      letter-spacing: 0.32em;
       color: var(--muted);
     }
-    .intro h2 {
-      margin: 0 0 20px;
-      font-size: clamp(18px, 3.8vw, 22px);
-      font-weight: 600;
-      letter-spacing: 0.2em;
+    .inspire .en-sub {
+      margin: 0 0 28px;
+      font-size: 10px;
+      letter-spacing: 0.22em;
+      color: #888;
     }
-    .intro p {
-      margin: 0 auto;
-      max-width: 28em;
-      font-size: clamp(13px, 2.7vw, 15px);
-      letter-spacing: 0.04em;
-      text-align: left;
-    }
-
-    .section {
-      padding: var(--gap) 0 0;
-    }
-    .section .copy {
-      padding: 0 var(--pad) clamp(22px, 4vw, 34px);
-    }
-    .section h2 {
-      margin: 0 0 14px;
-      font-size: clamp(16px, 3.3vw, 19px);
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      line-height: 1.45;
-    }
-    .section h3 {
-      margin: 22px 0 10px;
-      font-size: clamp(14px, 3vw, 16px);
-      font-weight: 600;
+    .inspire p {
+      margin: 0 auto 10px;
+      max-width: 22em;
+      font-family: "Songti SC", "Noto Serif SC", "STSong", serif;
+      font-size: clamp(13px, 2.8vw, 15px);
       letter-spacing: 0.06em;
+      line-height: 2;
     }
-    .section p {
-      margin: 0 0 12px;
-      font-size: clamp(13px, 2.7vw, 15px);
-      letter-spacing: 0.04em;
-      max-width: 36em;
-      color: #333;
-    }
-    .section p:last-child { margin-bottom: 0; }
-    .section strong { font-weight: 700; color: #1f1f1f; }
+    .studio-wrap { padding: 28px 0 var(--gap); }
 
-    .head-block {
-      padding: clamp(48px, 10vw, 72px) var(--pad) clamp(28px, 5vw, 40px);
+    /* —— Section heads —— */
+    .sec-head {
+      padding: clamp(56px, 12vw, 88px) var(--pad) clamp(36px, 7vw, 52px);
       text-align: center;
     }
-    .head-block h2 {
+    .sec-head h2 {
       margin: 0;
-      font-size: clamp(20px, 4.2vw, 26px);
+      font-size: clamp(22px, 4.6vw, 28px);
       font-weight: 500;
-      letter-spacing: 0.5em;
-      text-indent: 0.5em;
+      letter-spacing: 0.55em;
+      text-indent: 0.55em;
     }
-    .head-block .en {
-      margin: 14px 0 0;
+    .sec-head .en {
+      margin: 16px 0 0;
       font-size: 11px;
       letter-spacing: 0.28em;
       color: var(--muted);
     }
-    .head-block .brand {
+    .sec-head .brand {
       margin: 8px 0 0;
       font-size: 10px;
       letter-spacing: 0.2em;
       color: #888;
     }
 
-    .modules ol {
-      margin: 0;
-      padding: 0 var(--pad) clamp(24px, 5vw, 36px) calc(var(--pad) + 1.2em);
-      font-size: clamp(13px, 2.7vw, 15px);
+    /* —— Feature blocks —— */
+    .feature { padding-top: clamp(36px, 7vw, 56px); }
+    .feature .copy {
+      padding: clamp(28px, 6vw, 48px) var(--pad);
     }
-    .modules li { margin: 0 0 10px; }
-
-    table.specs {
-      width: calc(100% - 2 * var(--pad));
-      margin: 0 var(--pad) clamp(28px, 5vw, 40px);
-      border-collapse: collapse;
-      font-size: 13px;
+    .feature .copy.center { text-align: center; }
+    .feature .copy.center p,
+    .feature .copy.center h3 {
+      margin-left: auto; margin-right: auto;
     }
-    table.specs th, table.specs td {
-      border-bottom: 1px solid #c2b8ae;
-      padding: 10px 8px;
-      text-align: left;
-      vertical-align: top;
-    }
-    table.specs th {
-      width: 34%;
+    .feature h3 {
+      margin: 0 0 16px;
+      font-size: clamp(16px, 3.4vw, 19px);
       font-weight: 600;
-      color: #222;
+      letter-spacing: 0.04em;
+      line-height: 1.5;
+      max-width: 22em;
     }
-
-    .tips {
-      padding: 0 var(--pad) var(--gap);
-      font-size: 13px;
-      color: #444;
+    .feature p {
+      margin: 0 0 12px;
+      font-size: clamp(13px, 2.7vw, 15px);
+      letter-spacing: 0.04em;
+      line-height: 1.9;
+      max-width: 34em;
+      color: #333;
     }
-    .tips ul { margin: 8px 0 0; padding-left: 1.2em; }
-    .tips li { margin: 0 0 6px; }
-
-    .footer-note {
-      padding: 28px var(--pad) 48px;
+    .feature p:last-child { margin-bottom: 0; }
+    .feature strong { font-weight: 700; color: #1f1f1f; }
+    .swatch {
+      width: 72%;
+      margin: 8px auto 10px;
+      aspect-ratio: 2.4 / 1;
+      background: #f0eee6;
+    }
+    .swatch-label {
       text-align: center;
-      font-size: 12px;
-      color: var(--muted);
-      letter-spacing: 0.06em;
-      border-top: 1px solid #c8bfb6;
+      font-size: 14px;
+      letter-spacing: 0.35em;
+      margin: 0 0 8px;
     }
-    .footer-note a { color: #555; }
 
-    .banner {
+    .full-img { margin: 0; }
+    .pad-img { padding: 0 var(--pad) 0; }
+
+    .note {
       width: min(100%, var(--max));
-      margin: 16px auto 40px;
+      margin: 18px auto 40px;
       padding: 0 16px;
-      font-size: 13px;
-      color: #666;
+      font-size: 12px;
+      color: #777;
       line-height: 1.6;
     }
+    .note a { color: #555; }
   </style>
 </head>
 <body>
   <article class="page" itemscope itemtype="https://schema.org/Product">
     <meta itemprop="brand" content="FNJI 梵几" />
     <meta itemprop="sku" content="8516001" />
-    <meta itemprop="category" content="沙发" />
-    <link itemprop="url" href="https://fnji.com/furniture-detail?id=2310&isTmType=0" />
+    <meta itemprop="name" content="云岭沙发" />
 
+    <!-- 1. 开篇：文字 + 山脉图标图 -->
     <header class="hero">
-      <p class="line">山脊线 · CREST LINE</p>
-      <h1 itemprop="name">云岭沙发</h1>
-      <p class="sub">灵活多变的模块化系统真皮沙发</p>
-      <p class="en">Designed in 2023 · Modular Leather Sofa</p>
+      <h1>云岭沙发</h1>
+      <img class="icon" src="images/01-mountain-icon.jpg" alt="山脉线描图标" width="500" height="120" />
+      <p class="series">山 · 脊 · 线</p>
+      <p class="series-en">CREST LINE</p>
+      <p class="tag">灵活多变的模块化系统真皮沙发<br />提供多元生活解决方案</p>
     </header>
 
-    <figure>
-      <img src="images/hero.jpg" alt="云岭沙发模块组合置于草原之上，白与 cognac 真皮模块对比" itemprop="image" width="1200" height="1083" />
-      <figcaption class="sr-only">云岭沙发户外场景</figcaption>
+    <figure class="full-img">
+      <img src="images/01-lifestyle.jpg" alt="云岭沙发置于山前草甸：白色模块组合，前景 cognac 真皮" width="1200" height="1100" itemprop="image" />
     </figure>
 
-    <section class="intro" aria-labelledby="inspiration">
-      <p class="label">DESIGN INSPIRATION</p>
-      <h2 id="inspiration">设计灵感</h2>
-      <p itemprop="description">
-        梵几秉承着「东方、自然、隽永」的品牌理念，以连绵山脉为概念，打造模块化的云岭沙发。
-        沙发可延展、可组合、可变化——一如山脉，在不同的空间中呈现多样的形态。
-      </p>
+    <section class="inspire" aria-labelledby="inspire-title">
+      <div class="badge" aria-hidden="true">设计灵感</div>
+      <p class="en" id="inspire-title">DESIGN INSPIRATION</p>
+      <p class="en-sub">PRODUCT DESIGN</p>
+      <p itemprop="description">梵几秉承着「东方、自然、隽永」的品牌理念</p>
+      <p>以连绵山脉为概念</p>
+      <p>打造模块化的云岭沙发</p>
+      <p>沙发可延展，可组合，可变化</p>
+      <p>一如山脉，在不同的空间中呈现多样的形态</p>
     </section>
-
-    <figure>
-      <img src="images/nature.jpg" alt=" cognac 真皮模块沙发置于山崖草甸，旁有白色模块与黑柜" width="1200" height="1751" loading="lazy" />
+    <figure class="studio-wrap inset">
+      <img src="images/01-studio.jpg" alt="云岭沙发白色模块工作室产品图" width="1100" height="500" loading="lazy" />
     </figure>
 
-    <header class="head-block">
+    <!-- 2. 产品描述 -->
+    <header class="sec-head">
       <h2>产品描述</h2>
       <p class="en">DESIGN FEATURES</p>
       <p class="brand">ABOUT FNJI FURNITURE</p>
     </header>
 
-    <section class="section" aria-labelledby="f1">
+    <figure class="full-img">
+      <img src="images/02-nature.jpg" alt="云岭沙发与 cognac 扶手椅置于山崖草甸" width="1200" height="1766" loading="lazy" />
+    </figure>
+
+    <section class="feature" aria-labelledby="f1">
       <div class="copy">
-        <h2 id="f1">1. 以自然之态，塑造隽永格调</h2>
+        <h3 id="f1">1. 以自然之态，塑造隽永格调</h3>
         <p>
-          云岭沙发以鲜明的设计彰显出超高的辨识度与艺术性。其以简练大气的线条勾勒，呈现出几何变化之美，
-          犹如自然山脉屹立于家居空间中，形神兼备、气韵生动，构建出隽永东方的美居范本。
+          云岭沙发以鲜明的设计彰显出超高的辨识度与艺术性。其以简练大气的线条勾勒，呈现出几何变化之美，犹如自然山脉屹立于家居空间中，形神兼备、气韵生动，构建出隽永东方的美居范本。
         </p>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="f2">
-      <div class="copy">
-        <h2 id="f2">2. 模块化设计，灵活适配各式空间</h2>
+    <figure class="full-img">
+      <img src="images/03-mountain.jpg" alt="白色模块沙发线性组合，背景巨岩山壁" width="1200" height="1651" loading="lazy" />
+    </figure>
+
+    <section class="feature" aria-labelledby="f2">
+      <div class="copy center">
+        <h3 id="f2">2. 模块化设计，灵活适配各式空间</h3>
         <p>
           模块化系统为适应所处空间而设计，灵活契合于各种面积的布局，既可用于面积有限的家居客厅，也可用于宽敞的办公空间。
         </p>
       </div>
-      <figure>
-        <img src="images/modular.jpg" alt="云岭沙发模块化组合室内场景" width="1200" height="1336" loading="lazy" />
-      </figure>
-      <figure>
-        <img src="images/space.jpg" alt="云岭沙发在宽敞空间中的布局" width="1200" height="783" loading="lazy" />
-      </figure>
     </section>
 
-    <section class="section" aria-labelledby="f3">
+    <figure class="full-img">
+      <img src="images/03-interior.jpg" alt="云岭沙发室内转角布局，搭配黑色茶几与木柜" width="1200" height="960" loading="lazy" />
+    </figure>
+
+    <figure class="full-img" style="margin-top: var(--gap);">
+      <img src="images/04-living.jpg" alt="黑色云岭沙发客厅场景，搭配边几与圆形书架" width="1200" height="845" loading="lazy" />
+    </figure>
+
+    <section class="feature" aria-labelledby="f3">
       <div class="copy">
-        <h2 id="f3">3. 意大利进口头层牛皮包裹</h2>
-        <p>坐感舒适，耐用易打理。</p>
+        <h3 id="f3">3. 意大利进口头层牛皮包裹</h3>
+        <p>坐感舒适，耐用易打理</p>
+        <p><strong>意大利 DANI-LORD 半苯胺皮料（摔纹皮）</strong></p>
         <p>
-          <strong>意大利 DANI-LORD 半苯胺皮料（摔纹皮）</strong>：
-          意大利 DANI 头层牛皮，皮质纹理匀称细腻，触感如丝绸般柔滑，亲肤透气，紧致耐用，
-          具备耐磨损、不易褪色性能，易于日常打理维护。
-        </p>
-        <p>
-          因沙发座面较普通沙发宽大，其取材率较低，且制作耗时费力。
-          模块为呈现完整的一体美感，梵几精挑细选上等皮胚裁出大尺寸座面，确保细节之美。
+          意大利 DANI 头层牛皮，皮质纹理匀称细腻，触感如丝绸般柔滑，亲肤透气，紧致耐用，具备耐磨损、不易褪色性能，易于日常打理维护。
         </p>
       </div>
-      <figure>
-        <img src="images/leather.jpg" alt="意大利 DANI 头层牛皮纹理特写" width="1200" height="806" loading="lazy" />
-      </figure>
+      <div class="swatch" role="img" aria-label="沙白色板"></div>
+      <p class="swatch-label">沙白</p>
+      <div class="copy">
+        <p>
+          因沙发座面较普通沙发宽大，其取材率较低，且制作耗时费力。模块为呈现完整的一体美感，梵几精挑细选上等皮胚裁出大尺寸座面，确保细节之美。
+        </p>
+      </div>
     </section>
 
-    <section class="section" aria-labelledby="f4">
-      <div class="copy">
-        <h2 id="f4">4. 突破格局，坐靠有道</h2>
+    <figure class="full-img">
+      <img src="images/05-overview.jpg" alt="白色云岭沙发俯视场景，黑色异形茶几" width="1200" height="1805" loading="lazy" />
+    </figure>
+
+    <section class="feature" aria-labelledby="f4">
+      <div class="copy center">
+        <h3 id="f4">4. 突破格局，坐靠有道</h3>
         <p>
           沙发坐深宽大，轻松包容盘坐、倚躺等多种姿态，即便日常平躺，双腿亦可尽情舒展，如憩云端之上放松、惬意。
         </p>
       </div>
-      <figure>
-        <img src="images/deep-seat.jpg" alt="云岭沙发宽大坐深，展示盘坐与舒展姿态" width="1200" height="1751" loading="lazy" />
-      </figure>
-      <div class="copy" style="padding-top: clamp(28px,5vw,40px);">
-        <p>
-          独特的<strong>高扶手搭脑结构</strong>，符合人体工程学设计，有效舒缓日常僵硬肩颈和背部压力，让人靠起来更为舒适。
-        </p>
-      </div>
-      <figure>
-        <img src="images/armrest.jpg" alt="高扶手搭脑结构特写" width="1200" height="1475" loading="lazy" />
-      </figure>
     </section>
 
-    <section class="section" aria-labelledby="f5">
-      <div class="copy">
-        <h2 id="f5">5. 坐享云端，舒适惬意</h2>
+    <figure class="inset-sm">
+      <img src="images/05-reading.jpg" alt="黑色云岭沙发上阅读放松场景" width="1200" height="1498" loading="lazy" />
+    </figure>
+
+    <section class="feature">
+      <div class="copy center">
         <p>
-          坐垫软体采用<strong>高回弹海绵</strong>填充，软硬平衡，坐卧时尽享适中如一的柔弹，给予身体恰到好处的支撑感，且久坐不易塌陷。
+          独特的高扶手搭脑结构，符合人体工程学设计，有效舒缓日常僵硬肩颈和背部压力，让人靠起来更为舒适。
         </p>
+      </div>
+    </section>
+
+    <figure class="inset">
+      <img src="images/06-armrest.jpg" alt="高扶手搭脑结构倚靠示意" width="1200" height="1613" loading="lazy" />
+    </figure>
+
+    <section class="feature" aria-labelledby="f5">
+      <div class="copy center">
+        <h3 id="f5">5. 坐享云端，舒适惬意</h3>
+        <p>
+          坐垫软体采用高回弹海绵填充，软硬平衡，坐卧时尽享适中如一的柔弹，给予身体恰到好处的支撑感，且久坐不易塌陷。
+        </p>
+      </div>
+    </section>
+
+    <figure class="inset">
+      <img src="images/07-press.jpg" alt="高回弹海绵坐垫按压示意" width="1200" height="1436" loading="lazy" />
+    </figure>
+
+    <section class="feature">
+      <div class="copy">
         <p>
           靠背、扶手采用高回弹海绵填充，依据人体倚靠角度，贴合人体腰、背部曲线，提供舒适的承托，释放身体疲惫。
         </p>
+      </div>
+    </section>
+
+    <figure class="inset">
+      <img src="images/07-sit.jpg" alt="靠背承托与移动靠包使用场景" width="1200" height="1498" loading="lazy" />
+    </figure>
+
+    <section class="feature">
+      <div class="copy">
         <p>
           移动靠包采用高回弹海绵、丝棉填充，背部设有透气孔，舒适承压，躺靠更随心。
         </p>
       </div>
-      <figure>
-        <img src="images/cushion.jpg" alt="高回弹海绵坐垫剖面" width="1200" height="1405" loading="lazy" />
-      </figure>
-      <figure>
-        <img src="images/backrest.jpg" alt="靠背与移动靠包结构示意" width="1200" height="1405" loading="lazy" />
-      </figure>
-      <figure>
-        <img src="images/lounge.jpg" alt="云岭沙发倚靠放松场景" width="1200" height="1405" loading="lazy" />
-      </figure>
     </section>
 
-    <section class="section" aria-labelledby="f6">
-      <div class="copy">
-        <h2 id="f6">6. 实木框架，稳固承重</h2>
+    <figure class="inset">
+      <img src="images/08-leather.jpg" alt="真皮纹理与靠背细节特写" width="1200" height="1436" loading="lazy" />
+    </figure>
+
+    <section class="feature" aria-labelledby="f6">
+      <div class="copy center">
+        <h3 id="f6">6. 实木框架，稳固承重</h3>
         <p>
-          沙发主体框架精选<strong>俄罗斯进口落叶松实木</strong>精心打造，其木质坚硬稳固耐用，不易变形开裂，使用寿命长，可安心长久使用。
-        </p>
-        <p>
-          沙发底座采用 <strong>FAS 级北美白蜡木</strong>，稳固承托。
-          <strong>2.5cm</strong> 高的隐藏式腿脚，免去清扫沙发底部烦恼。
+          沙发主体框架精选俄罗斯进口落叶松实木精心打造，其木质坚硬稳固耐用，不易变形开裂，使用寿命长，可安心长久使用。
         </p>
       </div>
-      <figure>
-        <img src="images/frame.jpg" alt="俄罗斯落叶松实木框架结构" width="1200" height="1405" loading="lazy" />
-      </figure>
-      <figure>
-        <img src="images/legs.jpg" alt="隐藏式 2.5cm 腿脚细节" width="1200" height="590" loading="lazy" />
-      </figure>
     </section>
 
-    <section class="section" aria-labelledby="f7">
-      <div class="copy">
-        <h2 id="f7">7. 搭配峡湾边几，便捷置物</h2>
+    <figure class="inset">
+      <img src="images/08-room.jpg" alt="黑色云岭沙发客厅全景" width="1200" height="921" loading="lazy" />
+    </figure>
+
+    <section class="feature">
+      <div class="copy center">
         <p>
-          边几采用经典 <strong>C 字型结构</strong>设计，既省空间又便于收纳。其隐藏式底座可轻松嵌入沙发，便捷手边置物，享受触手可及的舒适。
+          沙发底座采用 <strong>FAS 级北美白蜡木</strong>，稳固承托。<strong>2.5cm</strong> 高的隐藏式腿脚，免去清扫沙发底部烦恼。
         </p>
       </div>
-      <figure>
-        <img src="images/side-table.jpg" alt="峡湾边几 C 字型嵌入沙发置物" width="1200" height="1321" loading="lazy" />
-      </figure>
     </section>
 
-    <section class="section modules" aria-labelledby="f8">
+    <figure class="inset-sm">
+      <img src="images/09-legs.jpg" alt="隐藏式 2.5cm 腿脚细节" width="1200" height="750" loading="lazy" />
+    </figure>
+
+    <section class="feature" aria-labelledby="f7">
       <div class="copy">
-        <h2 id="f8">8. 8 种模块，适配多种户型</h2>
+        <h3 id="f7">7. 搭配峡湾边几，便捷置物</h3>
+        <p>
+          边几采用经典 C 字型结构设计，既省空间又便于收纳。其隐藏式底座可轻松嵌入沙发，便捷手边置物，享受触手可及的舒适。
+        </p>
+      </div>
+    </section>
+
+    <figure class="inset">
+      <img src="images/09-sidetable.jpg" alt="峡湾边几 C 字型嵌入沙发" width="1200" height="1500" loading="lazy" />
+    </figure>
+
+    <section class="feature" aria-labelledby="f8">
+      <div class="copy">
+        <h3 id="f8">8. 8 种模块，适配多种户型</h3>
         <p>
           云岭沙发可以依据用户的个人需求与审美品味，从 8 种模块中自由选择，通过各个模块的巧妙组合，为不同家居空间提供多元化的搭配方案。
         </p>
       </div>
-      <ol>
-        <li><strong>Module 1</strong> — 大右扶手位 ＋ 小扶手位</li>
-        <li><strong>Module 2</strong> — 大扶手位 ＋ 多边形靠背位 ＋ 梯形半靠背位</li>
-        <li><strong>Module 3</strong> — 大扶手位 ＋ 多边形靠背位 ＋ 梯形半靠背位 ＋ 正方形靠背位</li>
-        <li><strong>Module 4</strong> — 大扶手位 ＋ 多边形靠背位 ＋ 梯形半靠背位 ＋ 正方形靠背位 ＋ 多边形墩位</li>
-        <li><strong>Module 5</strong> — 大扶手位 ＋ 多边形靠背位 ＋ 梯形半靠背位 ＋ 多边形墩位</li>
-        <li><strong>Module 6</strong> — 大扶手位 ＋ 梯形半靠背位 ＋ 多边形靠背位 ×2</li>
-        <li><strong>Module 7</strong> — 大扶手位 ＋ 梯形半靠背位 ＋ 多边形靠背位 ×2（变体组合）</li>
-        <li><strong>Module 8</strong> — 大扶手位 ＋ 梯形半靠背位 ＋ 多边形靠背位 ×2（变体组合）</li>
-      </ol>
-      <figure>
-        <img src="images/modules.jpg" alt="云岭沙发 8 种模块组合示意图" width="1100" height="6477" loading="lazy" />
-      </figure>
     </section>
 
-    <header class="head-block">
-      <h2>产品参数</h2>
-      <p class="en">PRODUCT KNOWLEDGE</p>
-      <p class="brand">ABOUT FNJI FURNITURE</p>
-    </header>
+    <!-- 模块组合：整图保留（复杂示意图） -->
+    <figure class="full-img">
+      <img src="images/10-modules-full.jpg" alt="云岭沙发 Module 1–8 组合示意图" width="1100" height="6477" loading="lazy" />
+    </figure>
 
-    <section aria-labelledby="specs">
-      <h2 id="specs" class="sr-only">模块尺寸与材质</h2>
-      <table class="specs">
-        <thead>
-          <tr><th>模块</th><th>尺寸（约）</th></tr>
-        </thead>
-        <tbody>
-          <tr><th>大扶手位</th><td>L/W 168 × P/D 88 × H 92（坐高 H42）</td></tr>
-          <tr><th>小扶手位</th><td>L/W 110 × P/D 89 × H 92（坐高 H42）</td></tr>
-          <tr><th>多边形靠背位</th><td>L/W 137 × P/D 113 × H 92（坐高 H42）</td></tr>
-          <tr><th>梯形半靠背位</th><td>L/W 103 × P/D 88 × H 92（坐高 H42）</td></tr>
-          <tr><th>梯形全靠背位</th><td>L/W 103 × P/D 88 × H 92（坐高 H42）</td></tr>
-          <tr><th>多边形墩位</th><td>L/W 130 × P/D 123 × H 42（坐高 H42）</td></tr>
-          <tr><th>正方形靠背位</th><td>L/W 96 × P/D 76 × H 77（坐高 H42）</td></tr>
-          <tr><th>正方形墩位</th><td>L/W 96 × P/D 76 × H 42（坐高 H42）</td></tr>
-        </tbody>
-      </table>
-
-      <table class="specs">
-        <thead>
-          <tr><th>项目</th><th>说明</th></tr>
-        </thead>
-        <tbody>
-          <tr><th>靠背及扶手底座</th><td>俄罗斯落叶松、桦木、实木多层板</td></tr>
-          <tr><th>底座</th><td>FAS 级北美白蜡木</td></tr>
-          <tr><th>软体填充物</th><td>聚氨酯海绵、丝棉</td></tr>
-          <tr><th>面料</th><td>DANI 半苯胺真皮（头层牛皮摔纹皮）</td></tr>
-          <tr><th>涂层</th><td>阿克苏诺贝尔环保漆</td></tr>
-          <tr><th>安装</th><td>整体运输，无需安装</td></tr>
-        </tbody>
-      </table>
-
-      <figure>
-        <img src="images/specs-diagram.jpg" alt="云岭沙发各模块尺寸标注图" width="1100" height="5182" loading="lazy" />
-      </figure>
-
-      <div class="tips">
-        <h3>温馨提示</h3>
-        <ul>
-          <li>请整体搬运，请勿拖拽。</li>
-          <li>请放置在平整的地面，并加以必要的防护，防止污染、虫蚀、受潮、暴晒。</li>
-          <li>若沙发沾染污渍，请及时采用软白布或吸水纸擦拭，切勿刮擦或使用破坏性方式处理。</li>
-          <li>请避免使用湿布或湿巾长时间擦拭，以防皮质受潮变硬。</li>
-          <li>皮面纹路及沟缝污垢，可用软布蘸取中性淡肥皂水轻拧后擦拭；切勿使用去污粉、松节油、汽油、酒精等。</li>
-          <li>圆珠笔油等色渍请立即用软橡皮轻拭；使用清洁剂前建议在隐蔽处先行试验。</li>
-        </ul>
-      </div>
-    </section>
-
-    <footer class="footer-note">
-      本页为详情图 → HTML 试转换 · 商品 BOM 8516001 ·
-      <a href="https://fnji.com/furniture-detail?id=2310&isTmType=0" rel="noopener">原官网页面</a>
-    </footer>
+    <!-- 产品参数：整图保留（尺寸标注+表格） -->
+    <figure class="full-img">
+      <img src="images/11-specs-full.jpg" alt="云岭沙发产品参数、模块尺寸与材质说明" width="1100" height="5182" loading="lazy" />
+    </figure>
   </article>
 
-  <p class="banner">
-    文案已转为真实 HTML（便于 AI / 搜索抓取）；实拍与结构图从原详情长图裁出。模块示意图与尺寸图因信息密度高，保留原图并辅以表格文字。
+  <p class="note">
+    HTML 试页 · 大段文案为真实文字（便于 AI 抓取）· 模块组合与产品参数保留原图 ·
+    <a href="https://fnji.com/furniture-detail?id=2310&isTmType=0">原官网</a>
   </p>
 </body>
 </html>
