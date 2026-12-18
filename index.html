@@ -195,6 +195,49 @@
       line-height: 1.6;
     }
     .note a { color: #555; }
+
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0,0,0,0); border: 0;
+    }
+    .params {
+      padding: clamp(28px, 5vw, 40px) var(--pad) var(--gap);
+    }
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: clamp(13px, 2.7vw, 14px);
+      margin-bottom: clamp(28px, 5vw, 40px);
+      background: #d0d0d0;
+    }
+    .spec-table th,
+    .spec-table td {
+      border: 1px solid #9a9a9a;
+      padding: 14px 12px;
+      vertical-align: top;
+      text-align: left;
+      line-height: 1.75;
+    }
+    .spec-table th {
+      width: 18%;
+      font-weight: 600;
+      background: #c8c8c8;
+      white-space: nowrap;
+    }
+    .tips h3 {
+      margin: 0 0 14px;
+      font-size: clamp(15px, 3.2vw, 17px);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+    }
+    .tips ul {
+      margin: 0;
+      padding-left: 1.15em;
+      font-size: clamp(13px, 2.7vw, 14px);
+      color: #333;
+      line-height: 1.85;
+    }
+    .tips li { margin: 0 0 8px; }
   </style>
 </head>
 <body>
@@ -407,10 +450,48 @@
       <img src="images/10-modules-full.jpg" alt="云岭沙发 Module 1–8 组合示意图" width="1100" height="6477" loading="lazy" />
     </figure>
 
-    <!-- 产品参数：整图保留（尺寸标注+表格） -->
+    <!-- 产品参数：模块尺寸图保留；材质表与温馨提示用文字（避免小字压成「蚊子」） -->
     <figure class="full-img">
-      <img src="images/11-specs-full.jpg" alt="云岭沙发产品参数、模块尺寸与材质说明" width="1100" height="5182" loading="lazy" />
+      <img src="images/11-specs-modules.jpg" alt="云岭沙发各模块尺寸标注图" width="1200" height="4000" loading="lazy" />
     </figure>
+
+    <section class="params" aria-labelledby="params-table">
+      <h2 id="params-table" class="sr-only">材质与安装</h2>
+      <table class="spec-table">
+        <tbody>
+          <tr>
+            <th>材质</th>
+            <td>
+              靠背及扶手底座：俄罗斯落叶松、桦木、实木多层板<br />
+              底座：FAS 级北美白蜡木<br />
+              软体填充物：聚氨酯海绵、丝绵<br />
+              面料：DANI 半苯胺真皮（头层牛皮摔纹皮）
+            </td>
+          </tr>
+          <tr>
+            <th>涂层</th>
+            <td>阿克苏诺贝尔环保漆</td>
+          </tr>
+          <tr>
+            <th>安装</th>
+            <td>整体运输，无需安装</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="tips">
+        <h3>温馨提示</h3>
+        <ul>
+          <li>请整体搬运，请勿拖拽。</li>
+          <li>请放置在平整的地面，并加以必要的防护，防止污染、虫蚀、受潮、暴晒。</li>
+          <li>若沙发沾染污渍，请及时采用软白布或吸水纸进行擦拭，切勿使用刮擦或其他具有破坏性的处理方式。</li>
+          <li>请避免使用湿布或湿巾进行擦拭，以防皮质因长时间受潮而变硬，失去原有的柔软性。</li>
+          <li>对于沙发皮面纹路及沟缝间的污垢，建议使用软布蘸取中性淡肥皂水，轻拧后擦拭。切勿使用去污粉、松节油、汽油、酒精等物品，以免对皮质造成损害。</li>
+          <li>若沙发皮面不慎沾染圆珠笔油等颜色印记，请立即使用软橡皮轻轻擦拭，以免污渍扩散或留下永久性痕迹。在选择市面上的中性清洁剂时，务必谨慎，避免直接将清洁剂倾倒于污渍斑点之上。</li>
+          <li>为确保稳妥，建议先取一块干净的软布，在沙发背面的隐蔽位置进行清洁处理实验。清除污渍时应遵循自外向内的原则，以圆圈方式轻轻抹擦。清洁完成后，需立即使用小功率吹风机，自内向外逐次吹干，以免对皮质造成损害。</li>
+        </ul>
+      </div>
+    </section>
   </article>
 
   <p class="note">
